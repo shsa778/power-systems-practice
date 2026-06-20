@@ -1,2 +1,2 @@
 # hello
-print('hey friends')
+print('hey')
